@@ -26,7 +26,7 @@ A lo largo de mi trayectoria he desarrollado diversos proyectos, entre los que d
 
 ---
 
-## 📬 Contacto
+## 📬 Contacto.
 ¡Estoy abierto a colaborar o compartir conocimientos! Puedes encontrarme en:
 
 * 📧 **Correo Personal:** [carlohumbertocp@gmail.com](mailto:carlohumbertocp@gmail.com)
